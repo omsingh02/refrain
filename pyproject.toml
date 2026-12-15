@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refrain"
+version = "0.1.0"
+description = "Time-synced Wayland layer-shell lyrics HUD and CLI lookup over MPRIS"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Om Singh" }]
+
+[project.urls]
+Homepage = "https://github.com/omsingh02/refrain"
+Repository = "https://github.com/omsingh02/refrain"
+
+[project.scripts]
+refrain = "refrain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
